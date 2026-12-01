@@ -7,7 +7,7 @@ I like the part before the code: sitting down with people and working out what w
 Most of my work code is private. A few things I've built on my own or with a team:
 
 - **[Junction 2026: a personal finance coach](https://eppuruotsalainen.com/projects/junction-2026/)**, 2nd place in S-Pankki's challenge. People ask questions about their own banking data, and the language model never does the arithmetic: every number comes from the finance engine and is checked. Team of four. [Code](https://github.com/EppuRuotsalainen/mydata-finance)
-- **[NEIPAlle?](https://eppuruotsalainen.com/projects/neipalle/)**, a small planner for two inside Telegram. Cloudflare Workers and D1, 160+ tests, in production. The repo is private; the case study has screenshots.
+- **[NEIPAlle?](https://eppuruotsalainen.com/projects/neipalle/)**, a small planner for two inside Telegram. Cloudflare Workers and D1, 160+ tests, in production. [Code](https://github.com/EppuRuotsalainen/date-plan)
 - **[Summer Body Bot](https://eppuruotsalainen.com/projects/summer-body-bot/)**, a Telegram bot for Aalto's inter-guild exercise competition, used by more than 500 students in 2025. [Code](https://github.com/EppuRuotsalainen/summer-body-bot)
 
 More on [eppuruotsalainen.com](https://eppuruotsalainen.com): [projects](https://eppuruotsalainen.com/projects/), [CV](https://eppuruotsalainen.com/cv/). Or find me on [LinkedIn](https://www.linkedin.com/in/eppuruotsalainen).
